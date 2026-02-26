@@ -1,0 +1,25 @@
+// Block Diagram
+digraph {
+	rankdir=LR
+	node_0 [label="+" color=lightgrey shape=circle style=filled]
+	node_1 [label=c color=lightblue shape=ellipse style=filled]
+	node_1 -> node_0
+	node_2 [label="×" color=lightgrey shape=box style=filled]
+	node_3 [label=a color=lightblue shape=ellipse style=filled]
+	node_3 -> node_2
+	node_4 [label="^" color=lightgrey shape=box style=filled]
+	node_5 [label=x color=lightblue shape=ellipse style=filled]
+	node_5 -> node_4
+	node_6 [label=2 shape=none]
+	node_6 -> node_4
+	node_4 -> node_2
+	node_2 -> node_0
+	node_7 [label="×" color=lightgrey shape=box style=filled]
+	node_8 [label=b color=lightblue shape=ellipse style=filled]
+	node_8 -> node_7
+	node_9 [label=x color=lightblue shape=ellipse style=filled]
+	node_9 -> node_7
+	node_7 -> node_0
+	node_10 [label=Output shape=none]
+	node_0 -> node_10
+}

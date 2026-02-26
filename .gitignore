@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.env
+# Opcional: Ignorar los resultados de las pruebas para que el repo esté limpio
+diagrama_*.png
+diagrama_*.dot
+final_*.png
+final_*.dot
+ecuacion_simple*
+trig_test*

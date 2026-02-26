@@ -1,0 +1,4 @@
+sympy
+graphviz
+networkx
+matplotlib
